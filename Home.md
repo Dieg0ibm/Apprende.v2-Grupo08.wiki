@@ -1,6 +1,6 @@
 # Objetivos:
 
-1. Generar un sistema de búsqueda accesible para cualquier miembro de Apprende.
+1. Poseer un sistema de búsqueda accesible para el personal de Apprende.
 
 1. Facilitar la Selección de Talleristas.
 
