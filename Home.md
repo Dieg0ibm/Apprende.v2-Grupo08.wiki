@@ -8,14 +8,17 @@
 
 1. Facilitar la realización de futuros talleres a través de un registro histórico.
 
+1. Facilitar el contacto de talleristas, guardando el contacto de los talleristas seleccionados con anterioridad. (Nuevo)
+
 1. Fomentar la creación de  talleres, a través de las nuevas propuestas de los talleristas. (Nuevo)
- 
+
+1. Agilizar la organizacion de nuevos talleres teniendo un registro de talleres propuestos. (Nuevo)
 
 # Criterios de Aceptación:
 
 Criterios de aceptación: 
 
-1. Los miembros de Apprende deben poder utilizar el sistema de búsqueda sin dificultades, incluso si no posee conocimientos técnicos.(Revisar, no creo que se puede comprobar)
+1. Los miembros de Apprende pueden utilizar el sistema de búsqueda sin dificultades.
 
 1. El sistema de búsqueda debe proporcionar perfiles de talleristas que coincidan de manera precisa con los criterios especificados por los miembros de Apprende.
 
@@ -25,9 +28,9 @@ Criterios de aceptación:
 
 1. Se debe llevar un registro de los talleristas seleccionados con sus respectivos medios de contacto. (Nuevo)
 
-1. Los talleristas deben poder presentar propuestas de talleres. (Nuevo)
+1. El sistema permite a talleristas escribir sus propuestas para futuros talleres. (Nuevo)
 
-1. Ejecutivos de apprende a través del sistema pueden leer y evaluar las propuestas de talleres. (Nuevo)
+1. Los ejecutivos de Apprende a través del sistema pueden leer y evaluar las propuestas de talleres para su futura organización. (Nuevo)
 
 
 # Actores Relevantes:
