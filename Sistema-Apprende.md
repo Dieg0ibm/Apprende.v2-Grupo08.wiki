@@ -16,8 +16,6 @@
 
 # Criterios de Aceptación:
 
-Criterios de aceptación: 
-
 1. Los miembros de Apprende pueden utilizar el sistema de búsqueda sin dificultades.
 
 1. El sistema de búsqueda debe proporcionar perfiles de talleristas que coincidan de manera precisa con los criterios especificados por los miembros de Apprende.
@@ -31,7 +29,6 @@ Criterios de aceptación:
 1. El sistema debe permitir a los talleristas registrar sus propuestas de talleres de manera clara y completa. (Nuevo)
 
 1. El sistema debe facilitar la organización de nuevos talleres al presentar un registro ordenado y filtrable de las propuestas recibidas, permitiendo a los ejecutivos de Apprende realizar una evaluación de estas. (Nuevo)
-
 
 # Actores Relevantes:
 * Google Custom Search JSON API
@@ -47,6 +44,14 @@ Criterios de aceptación:
 
 # Modelo De Objetos (HU #1)
 ![image](https://github.com/Dieg0ibm/Apprende-Grupo07/assets/128761663/6c08691a-e591-4b96-a925-405593a57294)
+
+# Proceso descrito por el cliente
+
+Este diagrama BPM representa como en el proceso de propuesta de taller en Apprende, un tallerista se registra en el sistema y completa un formulario con los detalles del taller propuesto. Esta propuesta es almacenada en el sistema para su revisión por parte de los ejecutivos de Apprende, quienes toman la decisión de aprobarla o rechazarla. Si la propuesta es aprobada, se procede a organizar el taller, en caso contrario, la propuesta es eliminada del sistema.
+
+![image](https://github.com/Dieg0ibm/Apprende.v2-Grupo08/assets/128761663/99fdfe9a-e7b4-4554-a257-17719dca0d5c)
+
+
 
 
 
