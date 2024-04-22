@@ -8,7 +8,7 @@
 
 1. Facilitar la realización de futuros talleres a través de un registro histórico.
 
-1. Facilitar el contacto de talleristas, guardando el contacto de los talleristas seleccionados con anterioridad. (Nuevo)
+1. Facilitar el contacto de talleristas, almacenando el contacto de los talleristas seleccionados con anterioridad. (Nuevo)
 
 1. Fomentar la creación de  talleres, a través de las nuevas propuestas de los talleristas. (Nuevo)
 
@@ -26,11 +26,11 @@ Criterios de aceptación:
 
 1. El registro histórico debe documentar de manera completa las actividades pasadas relacionadas con tallerista, insumos y gestión.
 
-1. Se debe llevar un registro de los talleristas seleccionados con sus respectivos medios de contacto. (Nuevo)
+1. El sistema debe mantener un registro actualizado de los talleristas seleccionados, incluyendo sus datos de contacto garantizando un fácil acceso. (Nuevo)
 
-1. El sistema permite a talleristas escribir sus propuestas para futuros talleres. (Nuevo)
+1. El sistema debe permitir a los talleristas registrar sus propuestas de talleres de manera clara y completa. (Nuevo)
 
-1. Los ejecutivos de Apprende a través del sistema pueden leer y evaluar las propuestas de talleres para su futura organización. (Nuevo)
+1. El sistema debe facilitar la organización de nuevos talleres al presentar un registro ordenado y filtrable de las propuestas recibidas, permitiendo a los ejecutivos de Apprende realizar una evaluación de estas. (Nuevo)
 
 
 # Actores Relevantes:
