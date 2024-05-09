@@ -40,7 +40,8 @@
 ![image](https://github.com/Dieg0ibm/Apprende-Grupo07/assets/128761663/e8758174-3aa2-4595-979e-47c768c628a0)
 
 # Modelo De Dominio
-![image](https://github.com/Dieg0ibm/Apprende.v2-Grupo08/assets/128761663/8e5749a6-1647-4954-bcbd-1c5376b96575)
+![image](https://github.com/Dieg0ibm/Apprende.v2-Grupo08/assets/128761663/0e352f51-db7e-49ec-a9c5-a2a06bc0f029)
+
 
 # Modelo De Objetos (HU #1)
 ![image](https://github.com/Dieg0ibm/Apprende-Grupo07/assets/128761663/6c08691a-e591-4b96-a925-405593a57294)
