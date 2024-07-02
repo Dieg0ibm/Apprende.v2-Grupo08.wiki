@@ -1,0 +1,1 @@
+Se incorporó correctamente el registro, permitiendo diferenciar el rol de ejecutivo como de tallerista para sus respectivas funcionalidades. 
