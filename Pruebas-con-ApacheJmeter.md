@@ -1,13 +1,13 @@
 
 # Explicación y parámetros
 Se realizaron tres pruebas distintas para diferentes endpoints de la API, con el objetivo de medir su capacidad para soportar múltiples entradas en tiempos reducidos. A continuación, se detallan las pruebas:
-1. Prueba 1: Envío de propuestas
+## 1. Prueba 1: Envío de propuestas
 * Simulación: 250 talleristas enviando propuestas
 * Duración: 10 segundos
-2. Prueba 2: Búsqueda de talleristas
+## 2. Prueba 2: Búsqueda de talleristas
 * Simulación: 20 trabajadores de Apprende realizando búsquedas
 * Duración: 10 segundos
-3. Prueba 3: Obtención de información de usuarios
+## 3. Prueba 3: Obtención de información de usuarios
 * Simulación: Obtención de información de 300 usuarios
 * Duración: 10 segundos
 
