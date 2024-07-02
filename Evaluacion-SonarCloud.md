@@ -5,7 +5,7 @@ SonarCloud encontró los 2 siguientes issues dentro de nuestro sistema:
 La única observación que sonarcloud realizó son los duplicados de strings literales, si no lo fijamos como una constante tendremos que modificar todas las líneas de código que tengan en el string en caso de querer realizar un ajuste, es por este motivo que para corregir el issue se definió una constante al comienzo del código de stm.py y en clases.py
 
 ## Recomendaciones hechas por SonarCloud
-Consideramos que nuestra API aborda todas las recomendaciones dadas por la aplicación tales como, crear código fácil de mantener o de tratar es importante para un trabajo eficiente. Consideramos esto ya que nuestro sistema no presentó múltiples issues que aborden distintas problemas. Solo presentó las mencionadas anteriormente.
+Consideramos que nuestra API aborda todas las recomendaciones dadas por la aplicación tales como, crear código fácil de mantener o de tratar. Algo sumamente importante para trabajar de manera eficiente y evitar problemas. Consideramos esto ya que nuestro sistema no presentó múltiples issues que aborden distintas problemas. Solo presentó las mencionadas anteriormente.
 
 ## Quality gate aprobados
 Aprobamos el siguiente quality gate:
